@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RxJS 4 Mario mechanics ported to RxJS 7.8.2 with functional Model–Update–View.">
+  <title>RxJS Mario · 7.8.2</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="eyebrow">REACTIVE COMPUTATION IN MOTION</p>
+        <h1>RxJS Mario <span>7.8.2</span></h1>
+        <p>One clock. One model. One rendering effect.</p>
+      </div>
+      <a href="https://github.com/Reactive-Extensions/RxJS/tree/master/examples/mario">Original RxJS 4 example ↗</a>
+    </header>
+    <section id="stage" aria-label="Side-view movement demonstration">
+      <div class="sky-detail" aria-hidden="true"></div>
+      <div class="ground" aria-hidden="true"></div>
+      <div id="runner" data-pose="stand" data-direction="right" aria-hidden="true">
+        <svg class="avatar" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 48" width="40" height="48" shape-rendering="crispEdges">
+          <!-- Original geometric pixel explorer; no third-party sprites. -->
+          <path fill="#48215b" d="M8 0h20v4h8v12H4V8h4z"/>
+          <path fill="#d94691" d="M8 4h20v4h8v4H4V8h4z"/>
+          <path fill="#ffd6a5" d="M12 16h20v12H8v-8h4z"/>
+          <path fill="#48215b" d="M24 16h4v4h-4zM8 16h4v8H8z"/>
+          <path fill="#fff1bb" d="M28 20h8v4h-8z"/>
+          <path fill="#723f9d" d="M8 28h24v12H8z"/>
+          <path fill="#f7c764" d="M12 28h4v8h-4zM24 28h4v8h-4z"/>
+          <path fill="#ffd6a5" d="M4 28h8v8H4zM28 28h8v8h-8z"/>
+          <g class="leg leg-a"><path fill="#48215b" d="M8 36h12v8H8zM4 44h16v4H4z"/></g>
+          <g class="leg leg-b"><path fill="#48215b" d="M20 36h12v8H20zM20 44h16v4H20z"/></g>
+        </svg>
+      </div>
+      <div class="stage-label">LIVE MODEL</div>
+    </section>
+    <footer>
+      <div class="controls"><kbd>←</kbd> <kbd>→</kbd> Walk <span>·</span> <kbd>↑</kbd> Jump <span>·</span> <kbd>↓</kbd> cancels jump intent</div>
+      <button id="reset" type="button">Reset position</button>
+      <output id="status" aria-label="Character state"></output>
+    </footer>
+    <p class="note">Hold ↑ to jump again on landing. The character can move beyond the viewport; reset restores the starting position. Use a physical keyboard.</p>
+    <p class="note">Based on Daniel Fudala's Elm-inspired example. New geometric artwork; no original game assets. Not affiliated with Nintendo.</p>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

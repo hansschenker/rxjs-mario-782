@@ -1,0 +1,26 @@
+RxJS Mario 7.8.2
+Adaptation of Reactive-Extensions/RxJS, examples/mario/index.js
+https://github.com/Reactive-Extensions/RxJS/tree/master/examples/mario
+
+Upstream notice (license.txt):
+Copyright (c) Microsoft.  All rights reserved.
+Microsoft Open Technologies would like to thank its contributors, a list
+of whom are at http://rx.codeplex.com/wikipage?title=Contributors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+Original sample by Daniel Fudala, inspired by Mario.elm.
+Adapted to TypeScript, RxJS 7.8.2, functional Model–Update–View,
+browser animation frames, explicit lifecycles and new original artwork
+by Hans Schenker with assistance from OpenAI GPT-6.2 (ChatGPT).
+No original game sprites are included. Mario is a Nintendo character;
+this project is an independent educational code example.
